@@ -25,19 +25,20 @@ export default function Profile() {
       <div className="text-foreground/85 space-y-5 leading-7">
         <p>
           Building product UI at{" "}
-          <TextLink href="https://svitla.com">Svitla Systems</TextLink>. I led
-          a platform-wide migration to Next.js, shipped an AI-powered story
-          creation pipeline, and now guide frontend standards and architecture
-          across teams.
+          <TextLink href="https://svitla.com">Svitla Systems</TextLink> for a
+          family history platform. I built the frontend for its AI features
+          (story creation from historical records, a conversational assistant,
+          image generation) and own the login and checkout flows around
+          them.
         </p>
         <p>
           I care about interfaces that feel considered in production:
-          accessible components, consistent design systems, and fast pages.
-          Based in Argentina, working remotely in English.
+          accessible components, fast pages, and code other people enjoy
+          reviewing. Based in Argentina, working remotely in English.
         </p>
         <p>
-          Open to senior frontend roles on product-focused teams. Read my{" "}
-          <TextLink href="/resume">resume</TextLink> or{" "}
+          Open to remote frontend roles on small, product-focused teams. Read
+          my <TextLink href="/resume">resume</TextLink> or{" "}
           <TextLink href={siteConfig.links.email}>send me an email</TextLink>.
         </p>
       </div>

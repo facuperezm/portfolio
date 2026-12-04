@@ -2,10 +2,10 @@ import { type SiteConfig } from "../types";
 
 export const siteConfig: SiteConfig = {
   name: "Facundo Perez Montalvo",
-  title: "Senior Frontend Developer",
+  title: "Frontend Developer",
   nickname: "Facu",
   description:
-    "Senior Frontend Developer specializing in React, Next.js, and TypeScript. Design systems, performance, and polished interfaces.",
+    "Frontend Developer building AI-powered product interfaces with React, Next.js, and TypeScript. Auth, payments, and polished UI for real products.",
   url: "https://www.facuperezm.com",
   ogImage: "https://www.facuperezm.com/opengraph-image",
   links: {

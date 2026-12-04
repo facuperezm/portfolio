@@ -45,14 +45,52 @@ async function main() {
     await page.emulateMedia({
       colorScheme: "light",
       reducedMotion: "reduce",
+      media: "print",
     });
 
-    await page.goto(RESUME_URL, { waitUntil: "networkidle" });
+    // "load" rather than "networkidle": analytics beacons can stall the latter.
+    await page.goto(RESUME_URL, { waitUntil: "load", timeout: 60_000 });
+
+    const fontInfo = await page.evaluate(async () => {
+      await document.fonts.ready;
+      const loaded = [...document.fonts]
+        .filter((f) => f.status === "loaded")
+        .map((f) => `${f.family} ${f.weight} ${f.style}`);
+      const sheet = document.querySelector(".resume-sheet");
+      const family = sheet
+        ? getComputedStyle(sheet).fontFamily
+        : "missing .resume-sheet";
+      const opacity = sheet ? getComputedStyle(sheet).opacity : "missing";
+      return { family, loaded, opacity };
+    });
+    console.log("Computed resume font-family:", fontInfo.family);
+    console.log("Loaded fonts:", fontInfo.loaded.join(" | ") || "(none)");
+    console.log("Resume opacity:", fontInfo.opacity);
+    const fontOk =
+      /inter|fontresume/i.test(fontInfo.family) ||
+      fontInfo.loaded.some((f) => /inter|fontresume/i.test(f));
+    if (!fontOk) {
+      throw new Error(
+        `Resume font did not load (family=${fontInfo.family}). Refusing to write a fallback PDF.`,
+      );
+    }
+    if (fontInfo.opacity !== "1") {
+      throw new Error(
+        `Resume was not fully opaque (opacity=${fontInfo.opacity}). Refusing to write a faded PDF.`,
+      );
+    }
 
     await page.pdf({
       path: OUTPUT_PATH,
       format: "A4",
       printBackground: true,
+      displayHeaderFooter: false,
+      headerTemplate: "",
+      footerTemplate: "",
+      // Chromium emits a blank PDF if we rely on @page { margin: 0 } alone
+      // (preferCSSPageSize) after switching to web fonts. Explicit margins
+      // keep Inter embedded as CID TrueType and the page non-empty.
+      margin: { top: "12mm", bottom: "12mm", left: "16mm", right: "16mm" },
     });
 
     console.log(`PDF saved to ${OUTPUT_PATH}`);

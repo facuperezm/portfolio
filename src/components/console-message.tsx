@@ -7,10 +7,10 @@ export function ConsoleMessage() {
     console.log(
       `%c
   Facundo Perez Montalvo
-  Senior Frontend Developer
+  Frontend Developer
 
   React • Next.js • TypeScript
-  Product UI • Design Systems • Performance
+  AI product UIs • Auth • Payments
 
   Resume: https://www.facuperezm.com/resume
   Contact: facundoperezmontalvo@gmail.com

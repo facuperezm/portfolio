@@ -23,13 +23,12 @@ export const metadata: Metadata = {
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
   creator: siteConfig.name,
   keywords: [
-    "Senior Frontend Developer",
+    "Frontend Developer",
     "React",
     "Next.js",
     "TypeScript",
-    "Design Systems",
+    "AI Product UI",
     "Product UI",
-    "Performance",
   ],
   twitter: {
     card: "summary_large_image",
@@ -66,7 +65,7 @@ const jsonLd = {
     name: "Facundo Perez Montalvo",
     url: siteConfig.url,
     description: siteConfig.description,
-    jobTitle: "Senior Frontend Developer",
+    jobTitle: "Frontend Developer",
     sameAs: [siteConfig.links.github, siteConfig.links.linkedin],
     knowsAbout: [
       "JavaScript",
