@@ -7,24 +7,24 @@ import type {
 
 export const proofThemes: ProofTheme[] = [
   {
-    title: "Migration and architecture",
+    title: "AI product interfaces",
     description:
-      "Helped modernize legacy frontend surfaces with Next.js while resolving architectural and design-system constraints.",
+      "Built the frontend for AI-assisted story creation, a conversational assistant, and image generation: streaming chat, generate-and-revise flows, and clear AI disclaimers.",
   },
   {
-    title: "Design implementation quality",
+    title: "Authentication across brands",
     description:
-      "Turn product and design direction into accessible, production-ready interfaces with strong polish and consistency.",
+      "Owned the shared login used across several brands and the mobile apps, with its own CI, deploy pipeline, and tests.",
   },
   {
-    title: "Performance and API collaboration",
+    title: "Checkout and payments",
     description:
-      "Partner closely with the backend team to improve performance, API communication, and reliability.",
+      "Shipped checkout work with Apple Pay, Google Pay and PayPal, referral discounts, and pricing campaigns for sales events.",
   },
   {
-    title: "Ownership and developer experience",
+    title: "Modernization and review culture",
     description:
-      "Contribute frontend patterns and internal tooling that help the team ship with less friction.",
+      "Moved legacy admin and public pages to Next.js with server rendering, kept the stack current, and is one of the main frontend code reviewers.",
   },
 ];
 
@@ -103,11 +103,11 @@ export const experienceEntries: ExperienceEntry[] = [
     role: "Senior Frontend Developer",
     timeframe: "2024 — Now",
     summary:
-      "Joined as a Middle Frontend Developer and was promoted to Senior in January 2025.",
+      "Frontend developer on a family history platform. Joined as a Middle Frontend Developer and was promoted to Senior in January 2025.",
     highlights: [
-      "Designed and shipped an AI-powered story creation pipeline end to end, from architecture and technical docs to release ahead of deadline.",
-      "Drove the platform-wide migration to Next.js and turned Figma designs into accessible, production-ready components.",
-      "Set team-wide coding standards, cut a large share of legacy code, and lead code reviews and architecture discussions across teams.",
+      "Built the frontend for the platform's AI features: story creation from historical records, a conversational assistant, and image generation.",
+      "Owned the revenue-critical flows around the product: the shared login used across several brands and the mobile apps, and the checkout with Apple Pay, Google Pay, and PayPal.",
+      "Drove the move of legacy admin and public pages to Next.js with server rendering, and kept the stack current through Next.js 16, separating the marketing site from the app ahead of a major launch.",
     ],
   },
   {
@@ -136,19 +136,18 @@ export const resumeExperienceEntries: ResumeExperienceEntry[] = [
         title: "Senior Frontend Developer",
         timeframe: "January 2025 — Present",
         bullets: [
-          "Owned end-to-end delivery of complex features including an AI-powered story creation pipeline — designed the full architecture (Zustand state machine, dual user flows, feature flags), wrote technical documentation before implementation, and shipped ahead of deadline.",
-          "Drove a platform-wide Next.js migration, resolving critical architectural constraints. Translated Figma designs into accessible, production-ready React components with strong attention to design system consistency and performance.",
-          "Established team-wide coding standards and drove a large-scale legacy code reduction. Grew into cross-team leadership — conducting code reviews, guiding architecture, and partnering with backend and QA on delivery quality.",
-          "Use Claude Code and several other harnesses in the ever-evolving world of AI as part of the daily workflow, while shipping AI-powered features for a family history platform.",
+          "Built the frontend of the AI features on a family history platform: story creation from historical records (OCR plus generated drafts, Zustand store, two user flows), a streaming conversational assistant with record cards and family-tree links, and an image generation flow with revise, add-to-story, and paywall.",
+          "Owned the revenue-critical flows around the product: the shared login used across several brands and the mobile apps, and the checkout with Apple Pay, Google Pay, and PayPal.",
+          "Drove the move of legacy admin and public pages to Next.js with server rendering, and kept the stack current through Next.js 16, separating the marketing site from the app ahead of a major launch.",
+          "One of the main frontend code reviewers, working async with backend, mobile, and QA teams across time zones.",
         ],
       },
       {
         title: "Middle Frontend Developer",
         timeframe: "August 2024 — January 2025",
         bullets: [
-          "Led the migration of a legacy course platform to a modern React stack, ensuring seamless transition of content, functionality, and user experience.",
-          "Collaborated with QA to maintain high standards of design accuracy, functionality, and audio quality throughout the migration.",
-          "Built and enhanced internal developer tools, streamlining workflows and improving team productivity.",
+          "Led the migration of a legacy course platform to a modern React stack, keeping content, functionality, and UX intact.",
+          "Worked with QA on design accuracy and audio quality, and built internal developer tools.",
         ],
       },
     ],
@@ -161,9 +160,8 @@ export const resumeExperienceEntries: ResumeExperienceEntry[] = [
         title: "Technical Support Consultant & Frontend Developer",
         timeframe: "August 2023 — August 2024",
         bullets: [
-          "Resolved complex technical issues for software products, achieving a 95% customer satisfaction score across email and phone support.",
-          "Applied HTML, CSS, and JavaScript expertise to debug customer-facing frontend and backend issues, reducing resolution times.",
-          "Identified recurring user pain points and communicated findings to product teams, contributing to improved product usability.",
+          "Resolved complex technical issues with a 95% customer satisfaction score across email and phone support.",
+          "Debugged customer-facing issues in HTML, CSS, and JavaScript and fed user pain points back to product teams.",
         ],
       },
     ],
@@ -176,8 +174,8 @@ export const resumeExperienceEntries: ResumeExperienceEntry[] = [
         title: "Frontend React Developer",
         timeframe: "March 2022 — Present",
         bullets: [
-          "Built responsive web applications for local businesses across hospitality, services, and real estate, from requirements through deployment.",
-          "Delivered production-ready interfaces using React, Next.js, TypeScript, and Tailwind CSS, prioritizing performance and accessibility.",
+          "Built web apps for local businesses in hospitality, services, and real estate, from requirements to production.",
+          "Shipped Cartaonline, a restaurant SaaS with AI-assisted menu import (Vercel AI SDK), auth, and QR storefronts.",
         ],
       },
     ],
@@ -185,7 +183,7 @@ export const resumeExperienceEntries: ResumeExperienceEntry[] = [
 ];
 
 export const resumeSummary =
-  "Frontend Developer with a product-minded approach to React, Next.js, and TypeScript. I build polished interfaces, translate design systems into production code, and collaborate across product, QA, and backend to ship reliable user experiences.";
+  "Frontend Developer who ships AI-powered product interfaces in React, Next.js, and TypeScript. I built the frontend for AI story creation, a conversational assistant, and image generation on a family history platform, plus the login and checkout flows around them. I own features end to end and work async with distributed teams.";
 
 export const resumeStack = {
   frontend: [
@@ -193,13 +191,13 @@ export const resumeStack = {
     "Next.js",
     "TypeScript",
     "Tailwind CSS",
-    "Astro",
     "shadcn/ui",
+    "Astro",
   ],
-  product: ["Design implementation", "Accessibility", "Performance", "SEO"],
+  product: ["SSR and SEO", "Accessibility"],
   data: ["TanStack Query", "Zustand", "Zod", "React Hook Form", "Prisma", "Drizzle ORM"],
-  testing: ["Playwright", "Vitest", "React Testing Library", "Storybook"],
-  ai: ["Claude Code", "Cursor", "ChatGPT"],
+  testing: ["Vitest", "Playwright", "React Testing Library", "Storybook"],
+  ai: ["Claude Code", "Cursor", "ChatGPT", "Vercel AI SDK"],
 };
 
 export const resumeEducation = [
@@ -209,12 +207,12 @@ export const resumeEducation = [
 
 export const linkedinDraft = {
   headline:
-    "Senior Frontend Developer | React, Next.js, TypeScript | Product UI, design systems, performance",
+    "Frontend Developer | React, Next.js, TypeScript | AI-powered product UIs | Remote",
   about:
-    "Senior Frontend Developer focused on React, Next.js, and TypeScript. I build polished product interfaces, translate design direction into production-ready UI, and partner with backend, QA, and product teams to ship reliable user experiences.",
+    "I build product frontends in React, Next.js, and TypeScript, and lately most of it has been AI-powered: story creation from historical records, a conversational assistant with streaming chat, and image generation, all on a family history platform.\n\nAround those features I own the parts that have to be dependable: the shared login used across several brands and the mobile apps, and the checkout with Apple Pay, Google Pay, and PayPal. I work async with backend, mobile, and QA teams across time zones.\n\nI use Claude Code and Cursor every day. Based in Argentina, working remotely in English.",
 };
 
 export const githubProfileDraft = [
-  "Senior Frontend Developer specializing in React, Next.js, and TypeScript.",
+  "Frontend Developer building AI-powered product UIs with React, Next.js, and TypeScript.",
   "I care about product taste, maintainable code, and interfaces that feel intentional in production.",
 ];
